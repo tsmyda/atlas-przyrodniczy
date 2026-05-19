@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Edytory / system
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Skrypty deweloperskie - nie potrzebne na produkcji
+tools/
+
+# Pliki generowane przez fetch_media.py
+ptaki/img/credits.json
+malpy/img/credits.json
+malpy/xc_ids.json
