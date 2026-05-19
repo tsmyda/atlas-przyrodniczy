@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ptaki Polski. Atlas dla edukacji wczesnoszkolnej</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/atlas.css">
+</head>
+<body>
+<div class="app">
+  <a href="../index.html" class="back-link">Powrót do atlasu</a>
+
+  <header>
+    <div class="eyebrow">Rozdział pierwszy</div>
+    <h1>Ptaki <em>Polski</em></h1>
+    <div class="ornament"></div>
+    <p class="subtitle">Dwadzieścia gatunków, które warto znać. Przeglądaj zdjęcia, słuchaj głosów, sprawdzaj się w quizach.</p>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-view="browse">Przeglądaj</button>
+    <button class="tab" data-view="learn">Nauka</button>
+    <button class="tab" data-view="quiz-image">Quiz: wygląd</button>
+    <button class="tab" data-view="quiz-sound">Quiz: głos</button>
+  </nav>
+
+  <section class="view active" id="view-browse">
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="view" id="view-learn">
+    <div id="learn-container"></div>
+  </section>
+
+  <section class="view" id="view-quiz-image">
+    <div id="quiz-image-container"></div>
+  </section>
+
+  <section class="view" id="view-quiz-sound">
+    <div id="quiz-sound-container"></div>
+  </section>
+
+  <footer>
+    Zdjęcia: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>.
+    Nagrania: <a href="https://xeno-canto.org/" target="_blank" rel="noopener">xeno-canto</a>.
+  </footer>
+</div>
+
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal" id="modal"></div>
+</div>
+
+<script src="data.js"></script>
+<script src="../assets/js/atlas-engine.js"></script>
+</body>
+</html>

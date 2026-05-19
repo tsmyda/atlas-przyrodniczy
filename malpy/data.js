@@ -1,0 +1,242 @@
+/* =========================================================
+   Atlas małp - dane
+   xc = numer nagrania na xeno-canto.org (uzupełniany przez
+        skrypt tools/fetch_media.py; przy braku nagrania pozostaje null
+        i panel "Posłuchaj" pokaże komunikat)
+   wiki = tytuł artykułu na polskiej Wikipedii
+   ========================================================= */
+
+window.ATLAS_DATA = {
+  config: {
+    kind: "małpa",
+    imgDir: "img/",
+    imgExt: ".jpg",
+    quizLength: 10
+  },
+  species: [
+    {
+      pl: "Goryl zachodni",
+      lat: "Gorilla gorilla",
+      wiki: "Goryl zachodni",
+      xc: null,
+      size: "samce 140–180 cm, do 200 kg",
+      range: "lasy zachodniej Afryki",
+      status: "krytycznie zagrożony",
+      look: "Największa z małp. Masywne, czarne ciało. Krótka, brązowawa sierść na głowie. Dorosłe samce mają charakterystyczny srebrny grzbiet i nazywa się je srebrnogrzbietami.",
+      sound: "Niskie pomruki, charakterystyczne uderzenia otwartymi dłońmi w pierś, czasem huk i krzyk przy demonstracji siły.",
+      habitat: "Wilgotne lasy równikowe i bagienne w Kamerunie, Gabonie, Kongu i Republice Środkowoafrykańskiej.",
+      food: "Głównie roślinożerne. Owoce, liście, łodygi, czasem owady i termity.",
+      fact: "Goryl dorosły zjada nawet 30 kilogramów roślin dziennie. Mimo ogromu jest łagodny i bije się w pierś, by uniknąć prawdziwej walki."
+    },
+    {
+      pl: "Goryl wschodni",
+      lat: "Gorilla beringei",
+      wiki: "Goryl wschodni",
+      xc: null,
+      size: "samce 150–185 cm, do 220 kg",
+      range: "góry wschodniej Afryki",
+      status: "krytycznie zagrożony",
+      look: "Krępszy i ciemniejszy od kuzyna z zachodu. Sierść dłuższa, bo żyje wyżej i w chłodniejszym klimacie. Twarz szeroka, czarna.",
+      sound: "Pomruki, parsknięcia, niskie nawoływania w gęstym lesie. Stadem porozumiewa się też ciszej, mlaskając językiem.",
+      habitat: "Górskie lasy bambusowe Rwandy, Ugandy i wschodniego Konga, na wysokości nawet 4000 m.",
+      food: "Liście, łodygi bambusa, dzikie owoce, zioła.",
+      fact: "Goryl górski to jeden z najrzadszych ssaków świata. Dzięki ochronie jego liczba w ostatnich latach rośnie."
+    },
+    {
+      pl: "Szympans",
+      lat: "Pan troglodytes",
+      wiki: "Szympans zwyczajny",
+      xc: null,
+      size: "70–95 cm, 40–60 kg",
+      range: "Afryka równikowa",
+      status: "zagrożony",
+      look: "Czarna albo ciemnobrązowa sierść. Twarz, dłonie i stopy nagie, jasne u młodych, ciemniejsze u dorosłych. Wystające uszy, mocne ramiona.",
+      sound: "Słynne hukania, tak zwane pant-hooty, słychać kilometrami. Też piski, ostre krzyki i pomruki w stadzie.",
+      habitat: "Lasy tropikalne i sawanny od Senegalu po Tanzanię.",
+      food: "Owoce, liście, orzechy, owady, termity. Czasem poluje na mniejsze małpy.",
+      fact: "Szympansy używają narzędzi: patyków do wyciągania termitów, kamieni do rozłupywania orzechów. Uczą się tego od matek przez wiele lat."
+    },
+    {
+      pl: "Bonobo",
+      lat: "Pan paniscus",
+      wiki: "Bonobo",
+      xc: null,
+      size: "70–85 cm, 30–45 kg",
+      range: "Demokratyczna Republika Konga",
+      status: "zagrożony",
+      look: "Smuklejszy od szympansa, z czarniejszą twarzą, dłuższymi nogami i włosami przedzielonymi pośrodku głowy jak przedziałkiem.",
+      sound: "Wysokie piski, ciche pohukiwania. Mniej hałaśliwy od szympansa.",
+      habitat: "Wyłącznie lasy deszczowe na południe od rzeki Kongo.",
+      food: "Owoce, liście, łodygi, czasem drobne zwierzęta i grzyby.",
+      fact: "Najbliższy żyjący krewny człowieka, razem z szympansem. Bonobo słynie z pokojowego usposobienia i rozwiązywania konfliktów bez przemocy."
+    },
+    {
+      pl: "Orangutan borneański",
+      lat: "Pongo pygmaeus",
+      wiki: "Orangutan borneański",
+      xc: null,
+      size: "samce do 140 cm, 50–90 kg",
+      range: "wyspa Borneo",
+      status: "krytycznie zagrożony",
+      look: "Długa, rdzawopomarańczowa sierść. Bardzo długie ramiona, krótkie nogi. Dorosłe samce mają duże policzkowe poduszki po bokach twarzy.",
+      sound: "Słynne long calls samców, długie nawoływania niosące się przez las kilometrami. Też pomruki, mlaskania, jęki.",
+      habitat: "Lasy deszczowe nizinne i torfowiska Borneo.",
+      food: "Głównie owoce, zwłaszcza durian i figi. Też liście, kora, owady, czasem jaja ptaków.",
+      fact: "Słowo orangutan po malajsku znaczy leśny człowiek. Spędza prawie całe życie wysoko na drzewach i co noc buduje sobie świeże gniazdo z gałęzi."
+    },
+    {
+      pl: "Orangutan sumatrzański",
+      lat: "Pongo abelii",
+      wiki: "Orangutan sumatrzański",
+      xc: null,
+      size: "samce do 140 cm, 50–90 kg",
+      range: "wyspa Sumatra",
+      status: "krytycznie zagrożony",
+      look: "Bardzo podobny do borneańskiego, ale ma jaśniejszą, bardziej rudą sierść, dłuższą brodę i drobniejsze poduszki policzkowe u samców.",
+      sound: "Long calls samców rzadziej i krócej niż u kuzyna z Borneo. Też pomruki i piski młodych.",
+      habitat: "Wilgotne lasy północnej Sumatry, dziś już tylko mała część dawnego obszaru.",
+      food: "Owoce, liście, kora, owady, drobne kręgowce.",
+      fact: "Bardziej towarzyski od borneańskiego. Sumatrzańskie orangutany czasem łowią ryby z rzeki za pomocą włóczni z patyka."
+    },
+    {
+      pl: "Gibbon białoręki",
+      lat: "Hylobates lar",
+      wiki: "Gibbon białoręki",
+      xc: null,
+      size: "45–60 cm, 5–8 kg",
+      range: "Półwysep Indochiński",
+      status: "zagrożony",
+      look: "Smukłe ciało porośnięte gęstą sierścią, kremową albo czarną. Charakterystyczne białe dłonie i stopy oraz biała obwódka wokół twarzy.",
+      sound: "Para śpiewa razem o świcie. Pieśń wznosi się i opada przez kilkanaście minut, słychać ją z odległości dwóch kilometrów.",
+      habitat: "Lasy deszczowe Tajlandii, Malezji, Laosu i Birmy.",
+      food: "Owoce, liście, kwiaty, czasem jaja ptaków.",
+      fact: "Gibbony nie chodzą po drzewach, tylko przemieszczają się długimi zamachami ramion od gałęzi do gałęzi, czasem na odległość kilku metrów."
+    },
+    {
+      pl: "Siamang",
+      lat: "Symphalangus syndactylus",
+      wiki: "Siamang",
+      xc: null,
+      size: "75–90 cm, 10–14 kg",
+      range: "Sumatra i Półwysep Malajski",
+      status: "zagrożony",
+      look: "Największy z gibbonów. Cały czarny, długoramienny. Pod gardłem ma duży, nagi, rozdmuchiwany worek głosowy, czasem szary, czasem różowy.",
+      sound: "Para wzmacnia śpiew worka głosowego. Powstaje grzmiący duet słyszalny w lesie z odległości nawet kilku kilometrów.",
+      habitat: "Górne piętra lasów deszczowych Sumatry i Półwyspu Malajskiego.",
+      food: "Głównie owoce i liście, czasem owady i kwiaty.",
+      fact: "Pary siamangów są monogamiczne. Codziennie rano wyznaczają śpiewem swoje terytorium - można to nazwać wspólnym śpiewem małżeńskim."
+    },
+    {
+      pl: "Makak królewski",
+      lat: "Macaca mulatta",
+      wiki: "Makak królewski",
+      xc: null,
+      size: "45–65 cm + ogon, 5–10 kg",
+      range: "Azja południowa i wschodnia",
+      status: "najmniejszej troski",
+      look: "Brązowoszare, niezbyt długie ciało, różowawa, naga twarz. Krótki ogon. Tylna część grzbietu i zad często rude.",
+      sound: "Pojedyncze szczeknięcia, krótkie piski, gwizdy. W stadzie cały czas trwa gwar.",
+      habitat: "Lasy, miasta, świątynie, góry Indii, Chin, Nepalu, aż po Afganistan.",
+      food: "Wszystkożerny. Owoce, liście, nasiona, owady, jajka, też resztki ludzkiego jedzenia.",
+      fact: "Bardzo łatwo przystosowuje się do życia obok ludzi. W indyjskich miastach bywa zarówno świętością, jak i utrapieniem."
+    },
+    {
+      pl: "Makak japoński",
+      lat: "Macaca fuscata",
+      wiki: "Makak japoński",
+      xc: null,
+      size: "50–60 cm + ogon, 8–14 kg",
+      range: "Japonia",
+      status: "najmniejszej troski",
+      look: "Gęsta, brązowo-szara sierść. Czerwona, naga twarz i takie same pośladki. Krótki, gruby ogon.",
+      sound: "Krótkie nawoływania, piski, parsknięcia. Cisza w stadzie raczej rzadka.",
+      habitat: "Lasy japońskie, od ciepłych wysp południa po zaśnieżone góry Honsiu.",
+      food: "Owoce, liście, kora, owady, mięczaki, czasem ryby.",
+      fact: "To najdalej na północ żyjąca małpa świata. Zimą wygrzewa się w gorących źródłach, co jest popularnym widokiem turystycznym."
+    },
+    {
+      pl: "Pawian płaszczowy",
+      lat: "Papio hamadryas",
+      wiki: "Pawian płaszczowy",
+      xc: null,
+      size: "samce 70–80 cm + ogon",
+      range: "Róg Afryki, Półwysep Arabski",
+      status: "najmniejszej troski",
+      look: "Samce mają długą, srebrnoszarą grzywę okalającą głowę i ramiona, niczym płaszcz. Twarz nagą, różową. Samice są mniejsze, oliwkowobrązowe, bez grzywy.",
+      sound: "Niskie, ostre szczeknięcia, krzyki. Stado pawianów słychać z daleka.",
+      habitat: "Skaliste, suche tereny, sawanny, półpustynie Etiopii, Erytrei, Somalii i Jemenu.",
+      food: "Trawy, korzenie, nasiona, owady, czasem małe ssaki.",
+      fact: "Starożytni Egipcjanie uważali tego pawiana za świętego. Często przedstawiali go u boku boga Thota."
+    },
+    {
+      pl: "Mandryl",
+      lat: "Mandrillus sphinx",
+      wiki: "Mandryl",
+      xc: null,
+      size: "60–80 cm, samce do 30 kg",
+      range: "Afryka Zachodnia",
+      status: "narażony",
+      look: "Najbardziej kolorowy ssak świata. Samce mają jaskrawoniebieskie i czerwone żebrowane policzki oraz pomarańczową brodę. Krótki ogon, masywna budowa.",
+      sound: "Niskie pomruki, krzyki, parsknięcia. W lesie częściej go słychać niż widać.",
+      habitat: "Lasy deszczowe Gabonu, Kamerunu, Konga i Gwinei Równikowej.",
+      food: "Wszystkożerny. Owoce, nasiona, korzenie, owady, jaszczurki, drobne ssaki.",
+      fact: "Im jaskrawsze barwy pyska, tym silniejszy i ważniejszy samiec w stadzie. Stada potrafią liczyć ponad sto osobników."
+    },
+    {
+      pl: "Kapucynka czubata",
+      lat: "Sapajus apella",
+      wiki: "Kapucynka czubata",
+      xc: null,
+      size: "32–57 cm + długi ogon, 1,3–4,8 kg",
+      range: "Ameryka Południowa",
+      status: "najmniejszej troski",
+      look: "Brązowa, z ciemniejszą czuprynką na czubku głowy, jak czarna czapeczka mnicha. Długi, chwytny ogon.",
+      sound: "Wysokie, ostre piski i ćwierkotanie. Stado cały czas gwarzy.",
+      habitat: "Wilgotne lasy dorzecza Amazonki i sąsiednich krain.",
+      food: "Owoce, orzechy, owady, jaja, drobne kręgowce.",
+      fact: "Używa kamieni jako młotków do rozłupywania orzechów. Małe potrafią uczyć się tego nawet osiem lat, zanim opanują technikę."
+    },
+    {
+      pl: "Wyjec rudy",
+      lat: "Alouatta seniculus",
+      wiki: "Wyjec rudy",
+      xc: null,
+      size: "45–75 cm + długi ogon, 4–9 kg",
+      range: "północna Ameryka Południowa",
+      status: "najmniejszej troski",
+      look: "Sierść rudobrązowa, gęsta. Twarz naga, czarna. Długi, mocny, chwytny ogon. Samce mają powiększoną kość gnykową w gardle.",
+      sound: "Najgłośniejsza małpa świata. Wycie samców o świcie i zmierzchu niesie się przez las nawet pięć kilometrów.",
+      habitat: "Lasy nad Amazonką, Orinoko i u podnóży Andów w Kolumbii, Wenezueli, Brazylii, Peru.",
+      food: "Głównie liście, też owoce i kwiaty.",
+      fact: "Wyjce nie mają potrzeby częstego ruszania się. Liście są ciężkostrawne, więc małpa drzemie po posiłku nawet czternaście godzin dziennie."
+    },
+    {
+      pl: "Hulman szary",
+      lat: "Semnopithecus entellus",
+      wiki: "Hulman szary",
+      xc: null,
+      size: "60–80 cm + dłuższy ogon",
+      range: "subkontynent indyjski",
+      status: "najmniejszej troski",
+      look: "Smukła, popielatosrebrzysta sierść. Twarz, dłonie i stopy czarne. Bardzo długi ogon trzymany w charakterystyczny łuk nad grzbietem.",
+      sound: "Niskie pohukiwania, krótkie szczeknięcia ostrzegawcze, gdy w pobliżu zauważy lamparta lub tygrysa.",
+      habitat: "Lasy, góry, świątynie i miasta Indii, Sri Lanki, Nepalu i Bangladeszu.",
+      food: "Liście, owoce, kwiaty, pąki, nasiona.",
+      fact: "W hinduizmie hulman uchodzi za świętego, jako wcielenie boga Hanumana. W indyjskich miastach często chodzi swobodnie obok ludzi."
+    },
+    {
+      pl: "Nosacz sundajski",
+      lat: "Nasalis larvatus",
+      wiki: "Nosacz sundajski",
+      xc: null,
+      size: "samce 65–75 cm, 16–22 kg",
+      range: "Borneo",
+      status: "zagrożony",
+      look: "Rudobrązowa sierść, biały spód i kończyny. Samce mają ogromny, zwisający nos, który u starszych osobników przybiera kształt gruszki.",
+      sound: "Niski, donośny ryk samców. Im większy nos, tym głębszy głos.",
+      habitat: "Lasy nadrzeczne i namorzynowe wyspy Borneo.",
+      food: "Liście, niedojrzałe owoce, nasiona.",
+      fact: "Świetnie pływa i nurkuje. Ma palce u stóp połączone delikatną błoną, co pomaga w wodzie."
+    }
+  ]
+};
